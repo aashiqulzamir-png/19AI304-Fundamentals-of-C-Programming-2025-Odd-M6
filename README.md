@@ -33,6 +33,7 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 void display(int n)
@@ -54,6 +55,7 @@ int main()
     printf("\n");
     return 0;
 }
+~~~
 # Output:
 <img width="432" height="86" alt="image" src="https://github.com/user-attachments/assets/b7f12ba0-db2b-446f-b548-1a8a26dbb713" />
 
@@ -102,6 +104,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int add(int a, int b)      { return a + b; }
@@ -143,6 +146,7 @@ int main()
     printf("Result = %d\n", result);
     return 0;
 }
+~~~
 # Output:
 <img width="417" height="438" alt="image" src="https://github.com/user-attachments/assets/de151b35-3cf2-471a-a2d9-40d637f32c6e" />
 
@@ -189,6 +193,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 struct employee
@@ -229,6 +234,7 @@ int main()
             printf("Emp No: %d, Name: %s, Salary: %.2f\n", emp[i].eno, emp[i].ename, emp[i].salary);
     return 0;
 }
+~~~
 # Output:
 <img width="583" height="637" alt="image" src="https://github.com/user-attachments/assets/8792e3b5-d6e5-404e-9e4a-71fae7c7e3c6" />
 
@@ -274,6 +280,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 struct date
@@ -313,6 +320,7 @@ int main()
     printf("Present age = %d years, %d months, %d days\n", p->cal_year, p->cal_month, p->cal_date);
     return 0;
 }
+~~~
 # Output:
 
 <img width="438" height="50" alt="image" src="https://github.com/user-attachments/assets/b34023ec-4d6d-4e71-8019-8e66ec0b17dd" />
@@ -353,6 +361,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 union abc
@@ -371,6 +380,7 @@ int main()
     printf("Character value : %c\n", ptr->b);
     return 0;
 }
+~~~
 # Output:
 
 <img width="320" height="81" alt="image" src="https://github.com/user-attachments/assets/e25f1ede-6b38-49fa-beea-f48b59234d8f" />
